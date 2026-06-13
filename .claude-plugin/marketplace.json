@@ -12,7 +12,7 @@
         "repo": "webhdx/nintendo-dev-skills"
       },
       "description": "Deploy builds over wiiload, simulate a GameCube controller via jiangtun, capture HDMI video, and read serial logs over a USB Gecko, with an orchestrator skill for the full test loop.",
-      "version": "0.1.0",
+      "version": "1.0.0",
       "category": "development",
       "tags": ["nintendo", "gamecube", "wii", "homebrew", "wiiload", "jiangtun"]
     }
