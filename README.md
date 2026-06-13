@@ -53,14 +53,6 @@ Installs all five skills (they trigger automatically by task) and prompts for th
 hardware settings via the install wizard (see [Configuration](#configuration)).
 Update later with `/plugin update nintendo-dev-skills@webhdx`.
 
-### Local development (unpublished)
-
-```bash
-claude --plugin-dir /path/to/nintendo-dev-skills            # load without installing
-# or add the local folder as a marketplace:
-/plugin marketplace add /path/to/nintendo-dev-skills
-```
-
 ## Layout
 
 ```
