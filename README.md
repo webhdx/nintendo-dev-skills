@@ -4,8 +4,6 @@ Agent skills for **Nintendo Wii / GameCube homebrew development**, usable both a
 a [Claude Code](https://docs.claude.com/en/docs/claude-code) plugin and via
 [skills.sh](https://www.skills.sh).
 
-> 🚧 Early scaffold. The skills below are stubs; functionality is being migrated in.
-
 ## Skills
 
 | Skill | What it does |
@@ -20,36 +18,63 @@ Give a high-level request like *"test my app on the console"* and
 `gamecube-test-rig` decomposes it across the focused skills; use the focused
 skills directly for single actions.
 
-## Install (Claude Code)
+## Install
+
+### skills.sh (npx)
+
+Install the skills as plain Agent Skills — no Claude Code plugin system needed:
+
+```bash
+npx skills add webhdx/nintendo-dev-skills          # all skills
+npx skills add gamecube-controller                 # a single skill by slug
+```
+
+The repo follows the skills.sh layout (`skills/<slug>/SKILL.md` + `skills.sh.json`
+for grouping), so it also lists directly on skills.sh. This path has no install
+wizard — configure with environment variables (see [Configuration](#configuration)).
+
+### Claude Code (plugin)
+
+Inside Claude Code:
 
 ```
 /plugin marketplace add webhdx/nintendo-dev-skills
 /plugin install nintendo-dev-skills@webhdx
 ```
 
-This installs all three skills; they trigger automatically by task. For local
-development without installing:
+…or from the terminal:
 
+```bash
+claude plugin marketplace add webhdx/nintendo-dev-skills
+claude plugin install nintendo-dev-skills@webhdx
 ```
-claude --plugin-dir /path/to/nintendo-dev-skills
+
+Installs all five skills (they trigger automatically by task) and prompts for the
+hardware settings via the install wizard (see [Configuration](#configuration)).
+Update later with `/plugin update nintendo-dev-skills@webhdx`.
+
+### Local development (unpublished)
+
+```bash
+claude --plugin-dir /path/to/nintendo-dev-skills            # load without installing
+# or add the local folder as a marketplace:
+/plugin marketplace add /path/to/nintendo-dev-skills
 ```
-
-## skills.sh
-
-The repo follows the skills.sh layout (`skills/<slug>/SKILL.md` + `skills.sh.json`
-for grouping), so it lists directly on skills.sh.
 
 ## Layout
 
 ```
 .claude-plugin/
-├── plugin.json          Claude Code plugin manifest (this repo is one plugin)
-└── marketplace.json     Claude Code marketplace catalog
+├── plugin.json           Claude Code plugin manifest (this repo is one plugin)
+└── marketplace.json      Claude Code marketplace catalog
 skills/
-├── wiiload-deploy/SKILL.md
-├── gamecube-controller/SKILL.md
-└── console-capture/SKILL.md
-skills.sh.json           skills.sh grouping/customization
+├── gamecube-test-rig/    orchestrator (no scripts; routes to the others)
+├── wiiload-deploy/        SKILL.md + scripts/wiiload_send.sh
+├── gamecube-controller/   SKILL.md + scripts/gc_input.py
+├── console-capture/       SKILL.md + scripts/gc_capture.sh
+└── usbgecko/              SKILL.md + scripts/gecko_log.py
+skills.sh.json            skills.sh grouping/customization
+LICENSE                   GPL-3.0
 ```
 
 ## Configuration
