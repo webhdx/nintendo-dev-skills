@@ -1,0 +1,34 @@
+{
+  "name": "nintendo-dev-skills",
+  "description": "Skills for Nintendo Wii/GameCube homebrew development: deploy builds over wiiload, simulate a GameCube controller via a u1f992/jiangtun device, and capture console video for visual feedback.",
+  "version": "0.1.0",
+  "author": {
+    "name": "webhdx"
+  },
+  "homepage": "https://github.com/webhdx/nintendo-dev-skills",
+  "repository": "https://github.com/webhdx/nintendo-dev-skills.git",
+  "license": "GPL-3.0-or-later",
+  "userConfig": {
+    "GC_INPUT_PORT": {
+      "type": "string",
+      "title": "jiangtun controller port",
+      "description": "Serial port of the RP2040 jiangtun device (e.g. /dev/cu.usbmodemXXXX or /dev/ttyACM0). Leave blank to autodetect."
+    },
+    "GECKO_PORT": {
+      "type": "string",
+      "title": "USB Gecko port",
+      "description": "Serial port of the USB Gecko FTDI adapter (e.g. /dev/cu.usbserial-XXXX or /dev/ttyUSB0). Leave blank to autodetect."
+    },
+    "GC_CAPTURE_INDEX": {
+      "type": "string",
+      "title": "HDMI capture device index",
+      "description": "Index of the USB HDMI capture device for ffmpeg (find with gc_capture.sh --list).",
+      "default": "0"
+    },
+    "CONSOLE_IP": {
+      "type": "string",
+      "title": "Console IP (wiiload)",
+      "description": "Console IP address for wiiload deploys. Leave blank to pass it per-command."
+    }
+  }
+}

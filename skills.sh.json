@@ -1,0 +1,16 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "notGrouped": "bottom",
+  "groupings": [
+    {
+      "title": "Hardware test rig",
+      "description": "Drive and observe a real GameCube from your computer.",
+      "skills": ["gamecube-controller", "console-capture", "usbgecko"]
+    },
+    {
+      "title": "Deploy",
+      "description": "Push homebrew builds to a console over the network.",
+      "skills": ["wiiload-deploy"]
+    }
+  ]
+}

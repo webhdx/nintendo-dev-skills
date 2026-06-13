@@ -1,0 +1,20 @@
+{
+  "name": "webhdx",
+  "owner": {
+    "name": "webhdx"
+  },
+  "description": "Skills for Nintendo Wii/GameCube homebrew development.",
+  "plugins": [
+    {
+      "name": "nintendo-dev-skills",
+      "source": {
+        "source": "github",
+        "repo": "webhdx/nintendo-dev-skills"
+      },
+      "description": "Deploy builds over wiiload, simulate a GameCube controller via jiangtun, and capture console video for visual feedback.",
+      "version": "0.1.0",
+      "category": "development",
+      "tags": ["nintendo", "gamecube", "wii", "homebrew", "wiiload", "jiangtun"]
+    }
+  ]
+}
