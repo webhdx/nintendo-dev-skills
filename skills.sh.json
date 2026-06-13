@@ -3,14 +3,14 @@
   "notGrouped": "bottom",
   "groupings": [
     {
-      "title": "Hardware test rig",
-      "description": "Drive and observe a real GameCube from your computer.",
-      "skills": ["gamecube-controller", "console-capture", "usbgecko"]
+      "title": "End-to-end",
+      "description": "The orchestrator that ties the rig together for a full test loop.",
+      "skills": ["gamecube-test-rig"]
     },
     {
-      "title": "Deploy",
-      "description": "Push homebrew builds to a console over the network.",
-      "skills": ["wiiload-deploy"]
+      "title": "Rig building blocks",
+      "description": "Individual capabilities: controller input, screen capture, serial logs, deploy.",
+      "skills": ["gamecube-controller", "console-capture", "usbgecko", "wiiload-deploy"]
     }
   ]
 }

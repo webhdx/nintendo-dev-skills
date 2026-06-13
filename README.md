@@ -10,13 +10,15 @@ a [Claude Code](https://docs.claude.com/en/docs/claude-code) plugin and via
 
 | Skill | What it does |
 |-------|--------------|
+| `gamecube-test-rig` | **Orchestrator** — turns "test my app on the console" into a deploy → drive → capture → read-logs workflow using the skills below. |
 | `wiiload-deploy` | Deploy a homebrew `.dol`/`.elf` build to a console over the network with wiiload. |
 | `gamecube-controller` | Simulate a GameCube controller from the computer via a [u1f992/jiangtun](https://github.com/u1f992/jiangtun) RP2040 device. |
 | `console-capture` | Capture a console's HDMI output via a USB capture card for visual feedback. |
 | `usbgecko` | Read console serial/debug logs over a USB Gecko (FTDI) adapter. |
 
-`gamecube-controller` + `console-capture` together form a see-and-react test rig
-for real hardware.
+Give a high-level request like *"test my app on the console"* and
+`gamecube-test-rig` decomposes it across the focused skills; use the focused
+skills directly for single actions.
 
 ## Install (Claude Code)
 
