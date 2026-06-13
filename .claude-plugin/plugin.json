@@ -1,6 +1,6 @@
 {
   "name": "nintendo-dev-skills",
-  "description": "Skills for Nintendo Wii/GameCube homebrew development: deploy builds over wiiload, simulate a GameCube controller via a u1f992/jiangtun device, and capture console video for visual feedback.",
+  "description": "Skills for Nintendo Wii/GameCube homebrew development: deploy builds over wiiload, simulate a GameCube controller via a u1f992/jiangtun device, capture console HDMI video, and read serial debug logs over a USB Gecko — plus an orchestrator that runs the full test loop.",
   "version": "0.1.0",
   "author": {
     "name": "webhdx"
