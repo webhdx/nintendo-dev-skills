@@ -1,26 +1,29 @@
 ---
-name: gamecube-test-rig
+name: console-test-rig
 description: >-
-  End-to-end orchestration for testing homebrew on a real Nintendo GameCube. Use
-  this skill when the user gives a high-level, multi-step hardware-testing request
-  rather than a single action — e.g. "test my app on the console", "deploy this
-  build and check it boots", "run through my app's menu on real hardware and tell
-  me what's wrong", "przetestuj moją aplikację na konsoli". It coordinates the
-  focused rig skills (deploy, controller, screen capture, serial logs) into one
-  workflow; reach for the individual skills directly for single actions.
+  End-to-end orchestration for testing homebrew on a real Nintendo console
+  (GameCube or Wii). Use this skill when the user gives a high-level, multi-step
+  hardware-testing request rather than a single action — e.g. "test my app on the
+  console", "deploy this build and check it boots", "run through my app's menu on
+  real hardware and tell me what's wrong", "przetestuj moją aplikację na konsoli".
+  It coordinates the focused rig skills (deploy, controller, screen capture,
+  serial logs) into one workflow; reach for the individual skills directly for
+  single actions.
 ---
 
-# GameCube test rig (orchestrator)
+# Console test rig (orchestrator)
 
-The entry point for testing homebrew on real GameCube hardware. A request like
-"test my app on the console" decomposes into steps handled by four focused
-skills — use each as the task needs (you rarely need all four for every request):
+The entry point for testing homebrew on a real Nintendo console — GameCube, or
+Wii (which has GameCube controller ports and runs the same deploy/capture/serial
+tooling). A request like "test my app on the console" decomposes into steps
+handled by four focused skills — use each as the task needs (you rarely need all
+four for every request):
 
 | Step | Use the skill | For |
 |------|---------------|-----|
 | Deploy the build | **`wiiload-deploy`** | push the `.dol`/`.elf` to the running console |
 | See the screen | **`console-capture`** | screenshot the HDMI output to inspect state |
-| Drive the UI | **`gamecube-controller`** | press buttons / move sticks via jiangtun |
+| Drive the UI | **`gamecube-controller`** | press buttons / move sticks via jiangtun (into a GameCube controller port — present on GameCube and original Wii) |
 | Read debug logs | **`usbgecko`** | tail serial/`gecko_printf` output and exceptions |
 
 ## Workflow

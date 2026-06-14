@@ -5,7 +5,7 @@
     {
       "title": "End-to-end",
       "description": "The orchestrator that ties the rig together for a full test loop.",
-      "skills": ["gamecube-test-rig"]
+      "skills": ["console-test-rig"]
     },
     {
       "title": "Rig building blocks",

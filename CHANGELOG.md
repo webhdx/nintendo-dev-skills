@@ -4,6 +4,15 @@ All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/), and the project adheres to
 [Semantic Versioning](https://semver.org/).
 
+## [2.0.0] - 2026-06-14
+
+### Changed
+- **Breaking:** renamed the `gamecube-test-rig` orchestrator skill to
+  `console-test-rig` and broadened it to cover both GameCube and Wii (the Wii has
+  GameCube controller ports and runs the same deploy/capture/serial tooling).
+  Update any explicit invocations from `nintendo-dev-skills:gamecube-test-rig` to
+  `nintendo-dev-skills:console-test-rig`; auto-triggering by task is unaffected.
+
 ## [1.0.0] - 2026-06-14
 
 Initial release.
